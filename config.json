@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "fpicalausa/remove-stale-branches",
+    "synced_tag": "v2.6.1",
+    "synced_commit": "9b829bc2975ade0c61e64e9613def53ec0732440",
+    "archived": false
+  }
+}
